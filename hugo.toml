@@ -1,0 +1,25 @@
+# hugo.toml – Docsy as Hugo Module
+baseURL = "https://semareit.github.io/example-requirements-specification-as-code/"
+locale = "en-us"
+title = "Example Requirements Specification as Code"
+
+# Git info for .Lastmod and .GitInfo
+enableGitInfo = true
+enableRobotsTXT = true
+
+# --- Module configuration ---
+[module]
+  proxy = "direct"
+
+  # Docsy requires the extended Hugo version
+  [module.hugoVersion]
+    extended = true
+    min = "0.160.1"
+
+  [[module.imports]]
+    path = "github.com/docsy/docsy/theme"
+    disable = false
+
+  [[module.imports]]
+    path = "github.com/google/docsy/dependencies"
+    disable = false
