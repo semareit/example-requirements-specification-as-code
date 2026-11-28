@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "hugo": "hugo"
+  },
   "workspaces": [
     "packages/hugoautogen"
   ]
